@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "voidscape:item/moon_rocket_item_2d"
+  }
+}
